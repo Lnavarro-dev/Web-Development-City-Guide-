@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Attractions</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <nav>
+        <h2>London Guide</h2>
+
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="attractions.html">Attractions</a></li>
+            <li><a href="favourites.html">Favourites</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <main>
+
+        <h1>London Attractions</h1>
+
+        <p>
+          Saved Places:
+          <span id="favCount">0</span>
+        </p>
+
+        <input
+            type="text"
+            id="searchInput"
+            placeholder="Search attractions...">
+
+        <select id="categoryFilter">
+
+            <option value="all">All Categories</option>
+
+            <option value="Landmark">
+                Landmark
+            </option>
+
+            <option value="Museum">
+                Museum
+            </option>
+
+            <option value="Park">
+                Park
+            </option>
+
+            <option value="Shopping">
+                Shopping
+            </option>
+
+            <option value="Culture">
+                Culture
+            </option>
+
+        </select>
+
+        <div id="attractionsContainer">
+
+        </div>
+
+    </main>
+
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>

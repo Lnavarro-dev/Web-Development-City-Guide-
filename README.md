@@ -49,4 +49,4 @@ The website allows users to discover attractions around London, search attractio
 Lucio Navarro
 
 CPU4104 Web Development Assignment
-London City Guide Project[README.md](https://github.com/user-attachments/files/36621909/README.md)
+London City Guide Project
